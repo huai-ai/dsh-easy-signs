@@ -1,0 +1,57 @@
+{
+  "name": "dsh-easy-signs",
+  "version": "0.5.2",
+  "private": false,
+  "type": "module",
+  "description": "DSH plugin: doorway signs at the tool boundary — tiny just-in-time nudges (unchanged result, door locked, blocked loop) instead of long prompt rules.",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "cordis",
+    "agent",
+    "hooks",
+    "prompt-engineering",
+    "guardrail"
+  ],
+  "scripts": {
+    "test": "node test/harness.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "huai <2261749750@qq.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huai-ai/dsh-easy-signs.git"
+  },
+  "homepage": "https://github.com/huai-ai/dsh-easy-signs#readme",
+  "bugs": {
+    "url": "https://github.com/huai-ai/dsh-easy-signs/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

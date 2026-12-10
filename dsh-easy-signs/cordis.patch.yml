@@ -1,0 +1,29 @@
+# 插入「门口招牌」(dsh-easy)。
+#
+# 它只做一件 env 层面的事：把「该怎么行动」从上下文开头的长规则，搬到
+# 每一次工具返回的最后一行——模型看得见它正在走的那一步该往哪走。
+#
+# 全部可选项都有默认值（见 index.js 的 DEFAULT_CONFIG）：
+#   enabled            默认 true，总开关
+#   signs              默认 true，出门招牌（工具结果末尾追加一行判定）
+#   blockDeniedRetry   默认 true，被门拒绝过的同一个调用，紧接着重试不执行
+#   preSign            默认 true，进门招牌（刚做过、结果没变的探测/执行，再跑一次不执行；连拦三次开闸）
+#   preStep            默认 true，抬头招牌（连续零增益或改完还没验时，在下一步开头补一句，一轮最多两句）
+#   stuckAsk           默认 true，同一处连着动到第 stuckAskAt 次时，替用户问一句「卡在哪」（问一句，不是贴提示）
+#   stuckAskAt         默认 3，第几次开始问
+#   quiet              默认 false，调试时把每次判定打到日志
+- insert:
+    - id: dsh-easy
+      name: "dsh-easy"
+      config:
+        enabled: true
+        signs: true
+        blockDeniedRetry: true
+        preSign: true
+        preStep: true
+        stuckAsk: true
+        stuckAskAt: 3
+        board: true
+        clock: true
+        clockGate: true
+        quiet: false
