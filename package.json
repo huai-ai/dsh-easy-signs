@@ -1,6 +1,6 @@
 {
   "name": "dsh-easy-signs",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "private": false,
   "type": "module",
   "description": "DSH plugin: doorway signs at the tool boundary — tiny just-in-time nudges (unchanged result, door locked, blocked loop) instead of long prompt rules.",
